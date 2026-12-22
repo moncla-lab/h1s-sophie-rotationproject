@@ -1,0 +1,144 @@
+Assuming unrestricted shared filesystem usage.
+host: BGS-STU26-109
+Building DAG of jobs...
+Using shell: /Users/sscobell/.nextstrain/runtimes/conda/env/bin/bash
+Provided cores: 18
+Rules claiming more threads will be scaled down.
+Job stats:
+job          count
+---------  -------
+parse            1
+filter           1
+align            1
+tree             1
+refine           1
+ancestral        1
+traits           1
+translate        1
+export           1
+all              1
+total           10
+
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 10:29:25 2026]
+Job 6: Parsing fasta into sequences and metadata
+Reason: Missing output files: results/metadata.tsv, results/sequences.fasta
+Shell command: 
+        augur parse             --sequences parsed/h1nx_combined_ha_updated1203.fasta             --output-sequences results/sequences.fasta             --output-metadata results/metadata.tsv             --fields strain accession subtype date division segment lineage clade host             --prettify-fields subtype division lineage clade host
+        
+[Thu Dec  3 10:29:28 2026]
+Finished jobid: 6 (Rule: parse)
+1 of 10 steps (10%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 10:29:28 2026]
+Job 5: 
+        Filtering to
+          - 10 sequence(s) per year host subtype division
+          - samples with missing region and country metadata
+          - excluding strains prior to 1900
+        
+Reason: Missing output files: results/filtered.fasta; Input files updated by another job: results/sequences.fasta, results/metadata.tsv
+Shell command: 
+        augur filter             --sequences results/sequences.fasta             --metadata results/metadata.tsv             --output results/filtered.fasta             --group-by year host subtype division             --sequences-per-group 10             --min-date 1900             --min-length 1600             --non-nucleotide
+        
+[Thu Dec  3 10:29:31 2026]
+Finished jobid: 5 (Rule: filter)
+2 of 10 steps (20%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 10:29:31 2026]
+Job 4: 
+        Aligning sequences to config/reference_ha_sequence.gb
+          - filling gaps with N
+        
+Reason: Missing output files: results/aligned.fasta; Input files updated by another job: results/filtered.fasta
+Shell command: 
+        augur align             --sequences results/filtered.fasta             --reference-sequence config/reference_ha_sequence.gb             --output results/aligned.fasta             --remove-reference             --nthreads 1
+        
+[Thu Dec  3 10:42:05 2026]
+Finished jobid: 4 (Rule: align)
+3 of 10 steps (30%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 10:42:05 2026]
+Job 3: Building tree
+Reason: Missing output files: results/tree-raw.nwk; Input files updated by another job: results/aligned.fasta
+Shell command: 
+        augur tree             --alignment results/aligned.fasta             --output results/tree-raw.nwk             --method iqtree             --nthreads 1
+        
+[Thu Dec  3 10:45:58 2026]
+Finished jobid: 3 (Rule: tree)
+4 of 10 steps (40%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 10:45:58 2026]
+Job 2: 
+        Refining tree
+          - estimate timetree
+          - use const coalescent timescale
+          - estimate marginal node dates
+        
+Reason: Missing output files: results/tree.nwk, results/branch-lengths.json; Input files updated by another job: results/metadata.tsv, results/aligned.fasta, results/tree-raw.nwk
+Shell command: 
+        augur refine             --tree results/tree-raw.nwk             --alignment results/aligned.fasta             --metadata results/metadata.tsv             --output-tree results/tree.nwk             --output-node-data results/branch-lengths.json             --timetree             --coalescent const             --date-confidence             --date-inference marginal             --clock-filter-iqd 4
+        
+[Thu Dec  3 11:04:13 2026]
+Finished jobid: 2 (Rule: refine)
+5 of 10 steps (50%) done
+Select jobs to execute...
+Execute 2 jobs...
+[Thu Dec  3 11:04:13 2026]
+Job 7: Inferring ancestral traits for host subtype division lineage clade
+Reason: Missing output files: results/traits.json; Input files updated by another job: results/tree.nwk, results/metadata.tsv
+Shell command: 
+        augur traits             --tree results/tree.nwk             --metadata results/metadata.tsv             --output results/traits.json             --columns host subtype division lineage clade             --confidence
+        
+[Thu Dec  3 11:04:13 2026]
+Job 8: Reconstructing ancestral sequences and mutations
+Reason: Missing output files: results/nt-muts.json; Input files updated by another job: results/tree.nwk, results/aligned.fasta
+Shell command: 
+        augur ancestral             --tree results/tree.nwk             --alignment results/aligned.fasta             --output-node-data results/nt-muts.json             --inference joint            --keep-ambiguous
+        
+[Thu Dec  3 11:04:33 2026]
+Finished jobid: 8 (Rule: ancestral)
+6 of 10 steps (60%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 11:04:33 2026]
+Job 9: Translating amino acid sequences
+Reason: Missing output files: results/aa-muts.json; Input files updated by another job: results/tree.nwk, results/nt-muts.json
+Shell command: 
+        augur translate             --tree results/tree.nwk             --ancestral-sequences results/nt-muts.json             --reference-sequence config/reference_ha_sequence.gb             --output results/aa-muts.json
+        
+[Thu Dec  3 11:04:36 2026]
+Finished jobid: 9 (Rule: translate)
+7 of 10 steps (70%) done
+[Thu Dec  3 11:06:39 2026]
+Finished jobid: 7 (Rule: traits)
+8 of 10 steps (80%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 11:06:39 2026]
+Job 1: Exporting data files for for auspice
+Reason: Missing output files: auspice/h1nx_ha_1203revised.json; Input files updated by another job: results/metadata.tsv, results/aa-muts.json, results/branch-lengths.json, results/tree.nwk, results/nt-muts.json, results/traits.json
+Shell command: 
+        augur export v2             --tree results/tree.nwk             --metadata results/metadata.tsv             --node-data results/branch-lengths.json results/traits.json results/nt-muts.json results/aa-muts.json            --auspice-config config/auspice_config.json             --include-root-sequence             --output auspice/h1nx_ha_1203revised.json
+        
+[Thu Dec  3 11:07:01 2026]
+Finished jobid: 1 (Rule: export)
+9 of 10 steps (90%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 11:07:01 2026]
+localrule all:
+    input: auspice/h1nx_ha_1203revised.json
+    jobid: 0
+    reason: Input files updated by another job: auspice/h1nx_ha_1203revised.json
+    resources: tmpdir=/var/folders/pd/fppnfjxj3fx0bh8p9tw_hf7m0000gp/T
+Shell command: None
+[Thu Dec  3 11:07:01 2026]
+Finished jobid: 0 (Rule: all)
+10 of 10 steps (100%) done
+Complete log(s): /Users/sscobell/swine-influenza/try_running_ha_eliminatelineageNA/.snakemake/log/2026-12-03T102925.495679.snakemake.log

@@ -1,0 +1,29 @@
+Map from character to field name
+A:	Humanseasonal
+B:	Laiv
+C:	Pdm
+D:	Trig
+E:	?
+
+
+Substitution rate (mu): 0.890631
+
+Equilibrium frequencies (pi_i):
+  A: 0.1057
+  B: 0.043
+  C: 0.2937
+  D: 0.5576
+
+Symmetrized rates from j->i (W_ij):
+	A	B	C	D
+  A	0	3.1241	1.4614	1.5164
+  B	3.1241	0	2.5336	9.7624
+  C	1.4614	2.5336	0	0.5198
+  D	1.5164	9.7624	0.5198	0
+
+Actual rates from j->i (Q_ij):
+	A	B	C	D
+  A	0	0.3302	0.1545	0.1603
+  B	0.1343	0	0.1089	0.4195
+  C	0.4292	0.7441	0	0.1527
+  D	0.8456	5.4438	0.2898	0

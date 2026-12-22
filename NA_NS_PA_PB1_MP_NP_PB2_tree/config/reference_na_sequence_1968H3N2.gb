@@ -1,0 +1,91 @@
+LOCUS       HM641190                1467 bp    cRNA    linear   VRL 01-OCT-2010
+DEFINITION  Influenza A virus (A/Hong Kong/1-6-MA21-2/1968(H3N2)) segment 6
+            neuraminidase (NA) gene, complete cds.
+ACCESSION   HM641190
+VERSION     HM641190.1
+KEYWORDS    .
+SOURCE      Influenza A virus (A/Hong Kong/1-6-MA21-2/1968(H3N2))
+  ORGANISM  Influenza A virus (A/Hong Kong/1-6-MA21-2/1968(H3N2))
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Polyploviricotina; Insthoviricetes; Articulavirales;
+            Orthomyxoviridae; Alphainfluenzavirus; Alphainfluenzavirus
+            influenzae.
+REFERENCE   1  (bases 1 to 1467)
+  AUTHORS   Ping,J., Dankar,S.K., Forbes,N.E., Keleta,L., Zhou,Y., Tyler,S. and
+            Brown,E.G.
+  TITLE     PB2 and hemagglutinin mutations are major determinants of host
+            range and virulence in mouse-adapted influenza A virus
+  JOURNAL   J. Virol. 84 (20), 10606-10618 (2010)
+   PUBMED   20702632
+REFERENCE   2  (bases 1 to 1467)
+  AUTHORS   Ping,J., Keleta,L., Forbes,N.E., Tyler,S. and Brown,E.G.
+  TITLE     Genomic and Structural Map of Adaptive Evolution of Human Influenza
+            A Virus to Increased Virulence in a Novel Mammalian Host
+  JOURNAL   Unpublished
+REFERENCE   3  (bases 1 to 1467)
+  AUTHORS   Ping,J., Keleta,L., Forbes,N.E., Tyler,S. and Brown,E.G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-JUL-2010) Department of Biochemistry, Microbiology
+            and Immunology, University of Ottawa, 451 Smyth Rd, Ottawa, Ontario
+            K1H 8M5, Canada
+COMMENT     GenBank Accession Numbers HM641190, HM641146, HM641157, HM641179,
+            HM641212, HM641135, HM641168, HM641201 represent sequences from the
+            8 segments of Influenza A virus (A/Hong
+            Kong/1-6-MA21-2/1968(H3N2)).
+FEATURES             Location/Qualifiers
+     source          1..1467
+                     /organism="Influenza A virus (A/Hong
+                     Kong/1-6-MA21-2/1968(H3N2))"
+                     /mol_type="viral cRNA"
+                     /strain="A/Hong Kong/1-6-MA21-2/1968"
+                     /serotype="H3N2"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:506387"
+                     /segment="6"
+                     /geo_loc_name="Hong Kong"
+                     /collection_date="1968"
+                     /note="passaged in mouse lung"
+     gene            20..1429
+                     /gene="NA"
+     CDS             20..1429
+                     /gene="NA"
+                     /codon_start=1
+                     /product="neuraminidase"
+                     /protein_id="ADM13464.1"
+                     /translation="MNPNQKIITIGSVSLTIATVCFLMQIAILVTTVTLHFKQYECDS
+                     PASNQVMPCEPIIIERNITEIVYLNNTTIEKEICPKVVEYRNWSKPQCQITGFAPFSK
+                     DNSIRLSAGGDIWVTREPYVSCDHGKCYQFALGQGTTLDNKHSNDTIHDRIPHRTLLM
+                     NELGVPFHLGTRQVCIAWSSSSCHDGKAWLHVCITGNDKNATASFIYDGRLVDSIGSW
+                     SQNILRTQESECVCINGTCTVVMTDGSASGRADTRILFIEEGKIVHISPLSGSAQHVE
+                     ECSCYPRYPGVRCICRDNWKGSNRPVVDINMEDYSIDSSYVCSGLVGDTPRNDDRSSN
+                     SNCRNPNNERGNQGVKGWAFDNGDDVWMGRTISKDLRSGYETFKVIGGWSTPNSKSQI
+                     NRQVIVDSDNRSGYSGIFSVEGKSCINRCFYVELIRGREQETRVWWTSNSIVVFCGTS
+                     GTYGTGSWPDGANINFMPI"
+ORIGIN      
+        1 agcaaaagca ggagtgaaaa tgaatccaaa tcaaaagata ataacaattg gctctgtctc
+       61 tctcaccatt gcaacagtat gcttcctcat gcagattgcc atcctggtaa ctactgtaac
+      121 attgcatttt aagcaatatg agtgcgactc ccccgcgagc aaccaagtaa tgccgtgtga
+      181 accaataata atagaaagga acataacaga gatagtgtat ttgaataaca ccaccataga
+      241 gaaagagata tgccccaaag tagtggaata cagaaattgg tcaaagccgc aatgtcaaat
+      301 tacaggattt gcaccttttt ctaaggacaa ttcaatccgg ctttctgctg gtggggacat
+      361 ttgggtgacg agagaacctt atgtgtcatg cgatcatggc aagtgttatc aatttgcact
+      421 cgggcagggg accacactag acaacaaaca ttcaaatgac acaatacatg atagaatccc
+      481 tcatcgaacc ctattaatga atgagttggg tgttccattt catttaggaa ccaggcaagt
+      541 gtgtatagca tggtccagct caagttgtca cgatggaaaa gcatggctgc atgtttgtat
+      601 cactgggaat gacaaaaatg caactgctag cttcatttat gacgggaggc ttgtggacag
+      661 tattggttca tggtctcaaa atatcctcag aacccaggag tcggaatgcg tttgtatcaa
+      721 tgggacttgc acagtagtaa tgactgatgg aagtgcttca ggaagagccg atactagaat
+      781 actattcatt gaagagggga aaattgtcca tattagccca ttgtcaggaa gtgctcagca
+      841 tgtagaagag tgttcctgtt atcctagata tcctggcgtc agatgtatct gcagagacaa
+      901 ctggaaaggc tctaataggc ccgtcgtaga cataaatatg gaagattata gcattgattc
+      961 cagttatgtg tgctcagggc ttgttggcga cacacctaga aacgacgaca gatctagcaa
+     1021 tagcaattgc aggaatccta acaatgagag agggaatcaa ggagtgaaag gctgggcctt
+     1081 tgacaatgga gatgacgtgt ggatgggaag aacgatcagc aaggatttac gctcaggtta
+     1141 tgaaactttc aaagtcattg gtggttggtc cacacctaat tccaaatcgc agatcaatag
+     1201 acaagtcata gttgacagcg ataatcggtc aggttactct ggtattttct ctgttgaggg
+     1261 caaaagctgc atcaataggt gcttttatgt ggagttgata aggggaaggg aacaggagac
+     1321 tagagtgtgg tggacctcaa acagtattgt tgtgttttgt ggcacttcag gtacctatgg
+     1381 aacaggctca tggcctgatg gggcgaacat caatttcatg cctatataag ctttcgcaat
+     1441 tttagaaaaa aactccttgt ttctact
+//
+

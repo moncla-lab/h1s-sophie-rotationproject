@@ -1,0 +1,25 @@
+Map from character to field name
+A:	Laiv
+B:	Pdm
+C:	Trig
+D:	?
+
+
+Substitution rate (mu): 0.381698
+
+Equilibrium frequencies (pi_i):
+  A: 0.0868
+  B: 0.477
+  C: 0.4362
+
+Symmetrized rates from j->i (W_ij):
+	A	B	C
+  A	0	2.7751	6.2012
+  B	2.7751	0	0.7217
+  C	6.2012	0.7217	0
+
+Actual rates from j->i (Q_ij):
+	A	B	C
+  A	0	0.241	0.5385
+  B	1.3236	0	0.3442
+  C	2.705	0.3148	0

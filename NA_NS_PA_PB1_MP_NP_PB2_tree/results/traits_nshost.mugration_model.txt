@@ -1,0 +1,21 @@
+Map from character to field name
+A:	Homosapiens
+B:	Susscrofa
+C:	?
+
+
+Substitution rate (mu): 3.876018
+
+Equilibrium frequencies (pi_i):
+  A: 0.1957
+  B: 0.8043
+
+Symmetrized rates from j->i (W_ij):
+	A	B
+  A	0	3.1761
+  B	3.1761	0
+
+Actual rates from j->i (Q_ij):
+	A	B
+  A	0	0.6217
+  B	2.5544	0

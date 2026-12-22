@@ -1,0 +1,81 @@
+LOCUS       MH785013                1413 bp    cRNA    linear   VRL 26-SEP-2018
+DEFINITION  Influenza A virus (A/Puerto Rico/8/1934(H1N1)) segment 6
+            neuraminidase (NA) gene, complete cds.
+ACCESSION   MH785013
+VERSION     MH785013.1
+KEYWORDS    .
+SOURCE      Influenza A virus (A/Puerto Rico/8/1934(H1N1))
+  ORGANISM  Influenza A virus (A/Puerto Rico/8/1934(H1N1))
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Polyploviricotina; Insthoviricetes; Articulavirales;
+            Orthomyxoviridae; Alphainfluenzavirus; Alphainfluenzavirus
+            influenzae.
+REFERENCE   1  (bases 1 to 1413)
+  AUTHORS   Ren,Z., Luo,L., Luo,Q., Zhang,T., Zhao,K., Wang,H., Zhang,R.,
+            Lu,Q., Shao,H., Wang,Y. and Wen,G.
+  TITLE     Epidemic Variation of H1N1 Avian Influenza Virus in China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1413)
+  AUTHORS   Ren,Z. and Wen,G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (21-AUG-2018) Institute of Animal Husbandary and
+            Veterinary Sciences, Hubei Academy of Agricultural Science, No. 1
+            Nanhu Yao Garden Hongshan District, Wuhan, Hubei 430064, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1413
+                     /organism="Influenza A virus (A/Puerto Rico/8/1934(H1N1))"
+                     /mol_type="viral cRNA"
+                     /strain="A/Puerto Rico/8/1934"
+                     /serotype="H1N1"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:211044"
+                     /segment="6"
+                     /geo_loc_name="Puerto Rico"
+                     /collection_date="1934"
+                     /note="passaged in embryonated eggs chicken eggs"
+     gene            21..1385
+                     /gene="NA"
+     CDS             21..1385
+                     /gene="NA"
+                     /codon_start=1
+                     /product="neuraminidase"
+                     /protein_id="AYA81845.1"
+                     /translation="MNPNQKIITIGSICMVVGLINLLLQIGNIISIWISHSIQTGSQN
+                     HTGICNQNIITYKNSTWVKDTTSVILTGNSSLCPIRGWAIYSKDNTIRIGSKGDVFVI
+                     REPFISCSHLECRTFFLTQGALLNDKHSNGTVKDRSPYRALMSCPVGEAPSPYNSRFE
+                     SVAWSASACHDGMGWLTIGISGPDNGAVAVLKYNGIITETIKSWRKKILRTQESECAC
+                     VNGSCFTIMTDGPSDGLASYKIFKIEKGKVTKSIELNARNFHYEECSCYPDTGKVMCV
+                     CRDNWHGSNRPWVSFDQNLDYQIGYICSGVFGDNPRPKDGTGSCGPVYVDGANGVKGF
+                     SYRYGNGVWIGRTKSHSSRHGFEMIWDPNGWTETDSKFSVRQDVVAMTDWSGYSGSFV
+                     QHPELTGLDCIRPCFWVELIRGRPKENTIWTSASSISFCGVNSDTVDWSWPDGAELPF
+                     TIDK"
+ORIGIN      
+        1 agcgaaagca ggagtttaaa atgaatccaa atcagaaaat aataaccatt ggatcaatct
+       61 gtatggtagt cggactaatt aacctactat tgcaaatagg gaatataatc tcaatatgga
+      121 ttagccattc aattcaaact ggaagtcaaa accatactgg aatatgcaac caaaacatca
+      181 ttacctataa aaatagcacc tgggtaaagg acacaacttc agtgatatta accggcaatt
+      241 catctctttg tcccatccgt gggtgggcta tatacagcaa agacaatacc ataagaattg
+      301 gttccaaagg agacgttttt gtcataagag agccctttat ttcatgttct cacttggaat
+      361 gcaggacctt ttttctgacc caaggtgcct tactgaatga caagcattca aatgggactg
+      421 ttaaggacag aagcccttat agggccttaa tgagctgccc tgtcggtgaa gctccgtccc
+      481 cgtacaattc aagatttgaa tcggttgctt ggtcagcaag tgcatgtcat gacggcatgg
+      541 gctggctaac aatcggaatt tcaggtccag ataatggagc agtggctgta ttaaaataca
+      601 acggcataat aactgaaacc ataaaaagtt ggaggaagaa aatattgagg acacaagagt
+      661 ctgaatgtgc ctgtgtaaat ggatcatgtt ttactataat gactgatggc ccgagtgatg
+      721 ggctggcctc gtacaaaatt ttcaagatcg aaaaggggaa ggttactaaa tcaatagagt
+      781 tgaatgcacg taattttcac tacgaggaat gttcctgtta ccctgatacc ggcaaagtga
+      841 tgtgtgtgtg cagagacaat tggcatggtt cgaaccggcc atgggtgtct ttcgatcaaa
+      901 acctggatta tcaaatagga tacatctgca gtggggtttt cggtgacaat ccgcgtccca
+      961 aagatggaac aggcagctgt ggtccagtgt atgttgatgg agcaaacgga gtaaagggat
+     1021 tttcatatag gtatggtaat ggtgtttgga taggaaggac caaaagtcac agttccagac
+     1081 atgggtttga gatgatttgg gatcctaatg gatggacaga gactgatagt aagttctctg
+     1141 tgaggcaaga tgttgtggca atgactgatt ggtcagggta tagcggaagt ttcgttcaac
+     1201 atcctgagct aacagggcta gactgtataa ggccgtgctt ctgggttgaa ttaatcaggg
+     1261 gacgacctaa agaaaacaca atctggacta gtgcgagcag catttctttt tgtggcgtga
+     1321 atagtgatac tgtagattgg tcttggccag acggtgctga gttgccattc accattgaca
+     1381 agtagtctgt tcaaaaaact ccttgtttct act
+//
+

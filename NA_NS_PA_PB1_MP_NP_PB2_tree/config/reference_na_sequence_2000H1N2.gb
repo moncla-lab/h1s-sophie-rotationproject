@@ -1,0 +1,79 @@
+LOCUS       HQ709204                1426 bp    cRNA    linear   VRL 23-MAR-2012
+DEFINITION  Influenza A virus (A/swine/Italy/18/2000(H1N2)) segment 6
+            neuraminidase (NA) gene, complete cds.
+ACCESSION   HQ709204
+VERSION     HQ709204.1
+KEYWORDS    .
+SOURCE      Influenza A virus (A/swine/Italy/18/2000(H1N2))
+  ORGANISM  Influenza A virus (A/swine/Italy/18/2000(H1N2))
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Polyploviricotina; Insthoviricetes; Articulavirales;
+            Orthomyxoviridae; Alphainfluenzavirus; Alphainfluenzavirus
+            influenzae.
+REFERENCE   1  (bases 1 to 1426)
+  AUTHORS   Moreno,A., Chiapponi,C., Boniotti,M.B., Sozzi,E., Foni,E.,
+            Barbieri,I., Zanoni,M.G., Faccini,S., Lelli,D. and Cordioli,P.
+  TITLE     Genomic characterization of H1N2 swine influenza viruses in Italy
+  JOURNAL   Vet. Microbiol. 156 (3-4), 265-276 (2012)
+   PUBMED   22112856
+REFERENCE   2  (bases 1 to 1426)
+  AUTHORS   Moreno,A., Sozzi,E. and Barbieri,I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-DEC-2010) Virologia, Instituto Zooprofilattico della
+            Lombardia e dell'Emilia Romagna, Via A. Bianchi 7/9, Brescia, BS
+            25124, Italy
+FEATURES             Location/Qualifiers
+     source          1..1426
+                     /organism="Influenza A virus
+                     (A/swine/Italy/18/2000(H1N2))"
+                     /mol_type="viral cRNA"
+                     /strain="A/swine/Italy/18/2000"
+                     /serotype="H1N2"
+                     /host="swine"
+                     /db_xref="taxon:936313"
+                     /segment="6"
+                     /geo_loc_name="Italy"
+                     /collection_date="Jan-2000"
+     gene            1..1410
+                     /gene="NA"
+     CDS             1..1410
+                     /gene="NA"
+                     /codon_start=1
+                     /product="neuraminidase"
+                     /protein_id="ADU85889.1"
+                     /translation="MNPNQKIITIGSVSLSIATTCFLMQIAILITTVTLHFKQYECGS
+                     PANNQVMTCEPIIIERNTTEIVYLTNITIEREIYPKTVEYRNWSMPQCKITGFAPFSK
+                     DNSIRLSAGGDIWVTREPYVSCEPGKCYQFALGQGTTLDNKHSNDTIHDRTPHRTLLM
+                     NELGVPFHLGTRQVCIAWSSSSCYDGKAWLHVCITGHDKNATASFIYDGRLVDSIGSW
+                     SMNILRTQESECVCINGTCTVVMTDGSASGKADTRILFIEEGKIVHISPLAGSAQHVE
+                     ECSCYPRYPGVRCICRDNWKGSNRPIVDINVEDYSIDSSYVCSGLVGDTPRNNDRSSS
+                     SYCRNPNNEKGGHGVKGWAFDDGNDLWMGRTISEDLRSGYETFKVIGGWSTPNSKLQI
+                     NRQVIVDSNNRSGYSGIFSVEGKSCINRCFYVELIRGRRTEARVWWTSNSIVVFCGTS
+                     GTYGTGTWPDGADINLMPV"
+ORIGIN      
+        1 atgaatccaa atcagaagat aataacaatt ggctctgttt ctctctccat tgcaacaaca
+       61 tgctttctca tgcaaattgc catcctgata actactgtaa cattacattt caagcagtat
+      121 gagtgcggct cccctgcgaa caaccaagtc atgacatgtg agccaataat aatagaaaga
+      181 aacacaacgg agatagtgta cttgactaac atcaccatag agagagaaat ataccccaaa
+      241 acagtggagt atagaaattg gtcaatgccc caatgcaaga tcacagggtt tgcacccttt
+      301 tccaaagaca attcaattcg gctttctgct ggtggggaca tttgggtgac aagagaacct
+      361 tatgtgtcat gcgaacctgg caaatgttac caatttgcac tcgggcaagg aaccacacta
+      421 gacaacaaac attcaaatga cacaatacat gacagaaccc ctcatcgaac cctactgatg
+      481 aatgaattgg gtgttccatt tcatttagga acaaggcaag tgtgcatagc gtggtccagc
+      541 tcaagttgtt acgatggaaa agcatggctg catgtttgca tcactggaca tgataaaaat
+      601 gcaactgcta gcttcattta cgatggtagg cttgtagaca gtatcggttc gtggtctatg
+      661 aatatcctca gaacccagga atcggaatgc gtttgcataa atgggacttg tacagtagta
+      721 atgactgatg gaagtgcttc aggaaaagct gataccagaa tactgttcat tgaagagggg
+      781 aaaattgttc atattagccc attagcaggg agtgcccaac atgtagagga gtgttcctgt
+      841 taccctcgat atcctggagt cagatgtatc tgcagagaca attggaaagg ctctaacagg
+      901 cccattgtag atataaatgt ggaagattat agcattgatt ccagttatgt gtgttcagga
+      961 cttgttggcg acacacccag gaacaacgac agatctagta gtagctattg tcgtaatcct
+     1021 aacaatgaga aggggggtca tggggtgaaa ggctgggctt ttgacgatgg aaatgacctg
+     1081 tggatgggaa gaacaatcag tgaggattta cgctcaggtt atgaaacatt taaagtcatt
+     1141 ggtggttggt ccacacctaa ttccaaattg cagataaata ggcaagtgat agttgatagc
+     1201 aacaataggt ctggttattc tggtattttc tctgttgaag gcaaaagctg cattaatagg
+     1261 tgtttttatg tggagctgat aagaggaaga agaacagaag ctagagtctg gtggacctca
+     1321 aacagtattg ttgtgttctg tggcacttca ggtacctatg gaacaggcac atggcctgat
+     1381 ggagcggaca tcaatcttat gcctgtataa gctttcgcaa ttccag
+//
+

@@ -1,0 +1,89 @@
+LOCUS       CY125912                1442 bp    cRNA    linear   VRL 26-OCT-2012
+DEFINITION  Influenza A virus (A/Ann Arbor/23/1957(H2N2)) neuraminidase (NA)
+            gene, complete cds.
+ACCESSION   CY125912
+VERSION     CY125912.1
+KEYWORDS    .
+SOURCE      Influenza A virus (A/Ann Arbor/23/1957(H2N2))
+  ORGANISM  Influenza A virus (A/Ann Arbor/23/1957(H2N2))
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Polyploviricotina; Insthoviricetes; Articulavirales;
+            Orthomyxoviridae; Alphainfluenzavirus; Alphainfluenzavirus
+            influenzae.
+REFERENCE   1  (bases 1 to 1442)
+  AUTHORS   Wentworth,D.E., Dugan,V., Halpin,R., Lin,X., Bera,J., Wester,E.,
+            Ghedin,E., Fedorova,N., Tsitrin,T., McLellan,M., Stockwell,T.,
+            Amedeo,P., Appalla,L., Bishop,B., Edworthy,P., Gupta,N., Hoover,J.,
+            Katzel,D., Li,K., Schobel,S., Shrivastava,S., Thovarai,V., Wang,S.,
+            Webster,R., Webby,R., Krauss,S., Bao,Y., Sanders,R., Dernovoy,D.,
+            Kiryutin,B., Lipman,D.J. and Tatusova,T.
+  TITLE     The NIAID Influenza Genome Sequencing Project
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1442)
+  CONSRTM   The NIAID Influenza Genome Sequencing Consortium
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2012) on behalf of JCVI/St Jude Childrens
+            Research Hospital/NCBI, National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+COMMENT     This work was supported by the National Institute of Allergy and
+            Infectious Diseases (NIAID), Genome Sequencing Centers for
+            Infectious Diseases (GSCID) program.
+FEATURES             Location/Qualifiers
+     source          1..1442
+                     /organism="Influenza A virus (A/Ann Arbor/23/1957(H2N2))"
+                     /mol_type="viral cRNA"
+                     /strain="A/Ann Arbor/23/1957"
+                     /serotype="H2N2"
+                     /host="Homo sapiens"
+                     /bio_material="CEIRS#CIP045-H2MS12#"
+                     /db_xref="taxon:488232"
+                     /segment="6"
+                     /geo_loc_name="USA: Michigan, Ann Arbor"
+                     /collection_date="1957"
+                     /note="Sample provided by Mount Sinai School of Medicine"
+     misc_feature    1..1442
+                     /db_xref="IRD:NIGSP_CEIRS_CIP045_H2MS_00012.NA"
+     gene            8..1417
+                     /gene="NA"
+     CDS             8..1417
+                     /gene="NA"
+                     /codon_start=1
+                     /product="neuraminidase"
+                     /protein_id="AFV53328.1"
+                     /translation="MNPNQKIITIGSVSLTIATVCFLMHIAILATTVTLHFKQHECDS
+                     PASNQAMPCEPIIIERNITEIVYLNNTTIEKEICPEVVEYRNWSKPQCQITGFAPFSK
+                     DNSIRLSAGGDIWVTREPYVSCDPGKCYQFALGQGTTLDNKHSNGTIHDRIPHRTLLM
+                     NELGVPFHLGTKQVCVAWSSSSCHDGKAWLHVCITGDDRNATASFIYDGRLVDSIGSW
+                     SQNILRTQESECVCINGTCTVVMTDGSASGRADTRILFIKEGKIVHISPLSGSAQHIE
+                     ECSCYPRYPDVRCICRDNWKGSNRPVIDINMEDYSIDSSYVCSGLVGDTPRNDDSSSN
+                     SNCRDPNNERGNPGVKGWAFDNGDDVWMGRTISKDLRSGYETFKVIGGWSTPNSKSQV
+                     NRQVIVDNNNWSGYSGIFSVEGKSCINRCFYVELIRGRPQETRVWWTSNSIVVFCGTS
+                     GTYGTGSWPDGANINFMPI"
+ORIGIN      
+        1 agtgaaaatg aatccaaatc aaaagataat aacaattggc tctgtctctc tcaccatcgc
+       61 aacagtatgc ttcctcatgc atattgccat cctggcaact actgtgacat tgcacttcaa
+      121 gcaacatgag tgcgactccc ccgcgagcaa ccaagcaatg ccatgcgaac caataataat
+      181 agaaaggaac ataacagaga tagtgtattt gaataacacc accatagaga aagagatttg
+      241 ccccgaagta gtagaataca gaaattggtc aaagccgcaa tgtcaaatta caggatttgc
+      301 acctttttct aaggacaatt caatccggct ttctgctggt ggggacattt gggtgacgag
+      361 agaaccttat gtgtcatgcg atcctggcaa gtgttatcaa tttgcactcg ggcaggggac
+      421 cacactagac aacaaacatt caaatggcac aatacatgat agaatccctc atcgaaccct
+      481 attaatgaat gagttgggtg ttccatttca tttaggaacc aaacaagtgt gtgtagcatg
+      541 gtccagctca agttgtcacg atggaaaagc atggttgcat gtttgtatca ctggggatga
+      601 tagaaatgca actgctagct tcatttatga cgggaggctt gtggacagta ttggttcatg
+      661 gtctcaaaat atcctcagga cccaggagtc ggaatgcgtt tgtatcaatg ggacttgcac
+      721 agtagtaatg actgatggaa gtgcatcagg aagagccgat actagaatac tattcattaa
+      781 agaggggaaa attgtccata ttagcccatt gtcaggaagt gctcagcata tagaggagtg
+      841 ttcctgttac cctcgatatc ctgacgtcag atgtatctgc agagacaact ggaaaggctc
+      901 taataggccc gttatagaca taaatatgga agattatagc attgattcca gttatgtgtg
+      961 ctcagggctt gttggcgaca cacccaggaa cgacgacagc tctagcaata gcaattgcag
+     1021 ggatcctaac aatgagagag ggaatccagg agtgaaaggc tgggcctttg acaatggaga
+     1081 tgatgtatgg atgggaagaa caatcagcaa agatttacgc tcaggttatg aaactttcaa
+     1141 agtcattggt ggttggtcca cacctaattc caaatcgcag gtcaatagac aggtcatagt
+     1201 tgacaacaat aattggtctg gttactctgg tattttctct gttgagggca aaagctgcat
+     1261 caataggtgc ttttatgtgg agttgataag gggaaggcca caggagacta gagtatggtg
+     1321 gacctcaaac agtattgttg tgttttgtgg cacttcaggt acttatggaa caggctcatg
+     1381 gcctgatggg gcgaacatca atttcatgcc tatataagct ttcgcaattt tagaaaaaaa
+     1441 ct
+//
+

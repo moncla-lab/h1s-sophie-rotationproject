@@ -1,0 +1,29 @@
+Map from character to field name
+A:	h1n1
+B:	h1n1v
+C:	h1n2
+D:	h1n2v
+E:	?
+
+
+Substitution rate (mu): 8.374531
+
+Equilibrium frequencies (pi_i):
+  A: 0.4376
+  B: 0.1779
+  C: 0.0757
+  D: 0.3088
+
+Symmetrized rates from j->i (W_ij):
+	A	B	C	D
+  A	0	0.1027	13.4591	0.1099
+  B	0.1027	0	0.2614	0.2243
+  C	13.4591	0.2614	0	0.6626
+  D	0.1099	0.2243	0.6626	0
+
+Actual rates from j->i (Q_ij):
+	A	B	C	D
+  A	0	0.0449	5.8894	0.0481
+  B	0.0183	0	0.0465	0.0399
+  C	1.0188	0.0198	0	0.0502
+  D	0.034	0.0693	0.2046	0
